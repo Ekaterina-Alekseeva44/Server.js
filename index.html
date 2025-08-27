@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фильмы</title>
+    <script
+      src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js">
+    </script>
+    <script src="script.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+    <section class="film">
+    <div class="container">
+    <form id="film-form" class="film__form" method="post" action="#">
+         <div class="custom-input">
+        <label class="custom-input__label" for="title">Название:</label><br>
+        <input class="custom-input__field" type="text" id="title" name="title"><br>
+        </div>
+        <div class="custom-input">
+        <label class="custom-input__label" for="genre">Жанр:</label><br>
+        <input class="custom-input__field" type="text" id="genre" name="genre"><br>
+        </div>
+        <div class="custom-input">
+        <label class="custom-input__label" for="releaseYear">Год:</label><br>
+        <input class="custom-input__field" type="text" id="releaseYear" name="releaseYear"><br>
+        </div>
+        <div class="custom-input">
+        <input class="custom-input__checked" type="checkbox" id="isWatched" name="isWatched" value="true">
+        <label class="custom-input__label-cheked" for="isWatched">Успели посмотреть?</label><br>
+        </div>
+        <div class="">
+        <input class="btn" type="submit" value="Отправить">
+        </div>
+    </form>
+
+    <form class="form-filter" action="#" id="form-filter" method="post">
+        <div class="form-filter__wrapper-input">
+        <div class="filter-input custom-input--size">
+        <label class="filter-input__label" for="title-filter"></label><br>
+        <input class="filter-input__field" type="text" id="title-filter" name="title" placeholder="Название фильма"><br>
+        </div>
+        <div class="filter-input custom-input--size">
+        <label class="filter-input__label" for="genre-filter"></label><br>
+        <input class="filter-input__field" type="text" id="genre-filter" name="genre" placeholder="Жанр"><br>
+        </div>
+        <div class="filter-input custom-input--size">
+        <label class="filter-input__label" for="releaseYear-filter"></label><br>
+        <input class="filter-input__field" type="text" id="releaseYear-filter" name="releaseYear" placeholder="Год релиза"><br>
+        </div>
+        <select class="select" id="selectField" name="isWatched" required>
+        <option value="">Вcе</option>
+        <option value="true">Да</option>
+        <option value="false">Нет</option>
+    </select>
+    <button class="btn btn--color" id="btn-deleteAll">Удалить всё</button>
+        </div>
+        
+
+    </form>
+    <table class="film__table" id="film-table">
+        <thead>
+            <tr>
+                <th class="film__table-header">Название</th>
+                <th class="film__table-header">Жанр</th>
+                <th class="film__table-header">Год</th>
+                <th class="film__table-header">Успели посмотреть?</th>
+                <th class="film__table-header">Действие</th>
+            </tr>
+        </thead>
+        <tbody id="film-tbody">
+            <!-- Rows will be inserted here -->
+        </tbody>
+    </table>
+    </div>
+    </section>    
+</body>
+</html>

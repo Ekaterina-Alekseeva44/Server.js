@@ -1,0 +1,140 @@
+/* Global */
+/* ------------------------------------ */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 30px;
+  color: #333;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+td {
+  vertical-align: top;
+}
+
+.just-validate-error-label {
+  margin-bottom: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Blocks */
+/* ------------------------------------ */
+.custom-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+.custom-input__field {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  min-height: 40px;
+}
+.custom-input__label {
+  display: block;
+  margin-bottom: 5px;
+}
+.custom-input__checked {
+  margin-bottom: 20px;
+}
+
+.film__form {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 0 auto 20px;
+  border-radius: 5px;
+  box-shadow: 0px 0px 5px #999;
+  margin: 0 0 20px;
+}
+.film__table {
+  width: 100%;
+  background-color: #fff;
+  text-align: left;
+  border-collapse: collapse;
+  box-shadow: 0px 0px 5px #999;
+}
+.film__table-header {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  background-color: #333;
+  color: #fff;
+}
+
+.film__form {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 0 auto 20px;
+  border-radius: 5px;
+  box-shadow: 0px 0px 5px #999;
+  margin: 0 0 20px;
+}
+.film__table {
+  width: 100%;
+  background-color: #fff;
+  text-align: left;
+  border-collapse: collapse;
+  box-shadow: 0px 0px 5px #999;
+}
+.film__table-header {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  background-color: #333;
+  color: #fff;
+}
+
+.form-filter__wrapper-input {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.select {
+  max-height: 40px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.btn {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 1px solid #333;
+  cursor: pointer;
+  min-height: 40px;
+}
+.btn:hover {
+  background-color: #fff;
+  color: #333;
+}
+.btn--color {
+  background-color: rgb(184, 30, 30);
+}
+
+.filter-input__field {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  min-height: 40px;
+}
+.filter-input__label {
+  display: block;
+}/*# sourceMappingURL=style.css.map */

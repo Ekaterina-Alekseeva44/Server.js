@@ -1,0 +1,23 @@
+.custom-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+
+  &__field {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  min-height: 40px;
+  }
+
+  &__label {
+  display: block;
+  margin-bottom: 5px;
+  }
+
+  &__checked {
+    margin-bottom: 20px;
+  }
+}

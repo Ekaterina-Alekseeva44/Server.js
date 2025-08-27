@@ -1,0 +1,14 @@
+.filter-input {
+
+&__field {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  min-height: 40px;
+  }
+
+    &__label {
+  display: block;
+  }
+  
+}

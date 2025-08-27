@@ -1,0 +1,25 @@
+.film {
+    &__form {
+        background-color: #fff;
+        padding: 20px;
+        margin-bottom: 0 auto 20px;
+        border-radius: 5px;
+        box-shadow: 0px 0px 5px #999;
+        margin: 0 0 20px;
+    }
+
+    &__table {
+        width: 100%;
+        background-color: #fff;
+        text-align: left;
+        border-collapse: collapse;
+        box-shadow: 0px 0px 5px #999;
+    }
+
+    &__table-header {
+        padding: 15px;
+        border-bottom: 1px solid #ddd;
+        background-color: #333;
+        color: #fff;
+    }
+}
